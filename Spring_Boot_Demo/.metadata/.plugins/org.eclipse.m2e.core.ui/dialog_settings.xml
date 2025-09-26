@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectImportWizardPage">
+		<list key="rootDirectory">
+			<item value="C:\Users\shash\Downloads\jdbcapi"/>
+			<item value="C:\Users\shash\Downloads\SpringBootPractice"/>
+			<item value="C:\Users\shash\OneDrive\Desktop\Spring_Boottt\tms"/>
+			<item value="C:\Users\shash\OneDrive\Desktop\Spring_Boottt\sms"/>
+			<item value="C:\Users\shash\OneDrive\Desktop\Spring_Boottt\calculator"/>
+			<item value="C:\Users\shash\OneDrive\Desktop\Spring_Boot\calculator"/>
+			<item value="C:\Users\shash\OneDrive\Desktop\Spring_Boot\sms"/>
+			<item value="C:\Users\shash\OneDrive\Desktop\Spring_Boot\demo"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+</section>

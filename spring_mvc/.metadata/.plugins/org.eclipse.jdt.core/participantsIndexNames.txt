@@ -1,0 +1,5 @@
+INDEX VERSION 1.134
+C:\Users\shash\OneDrive\Desktop\spring_mvc\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\314750150.index
+\ems\src\main\java
+C:\Users\sanath\Desktop\spring_mvc\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\314750150.index
+\ems\src\main\resources

@@ -1,0 +1,22 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8" isELIgnored="false" %>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>All Employee Page</title>
+</head>
+<body>
+	<h1>All Employees</h1>
+	<h3>${al }</h3>
+	
+	<table>
+		<tr>
+			<th>Id</th>
+			<th>Name</th>
+			<th>Job</th>
+			<th>Salary</th>
+		</tr>
+	</table>
+</body>
+</html>

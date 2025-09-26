@@ -1,0 +1,8 @@
+package first_spring_projects;
+
+import org.springframework.context.annotation.ComponentScan;
+
+@ComponentScan("first_spring_projects") //package name
+public class Config {
+
+}
